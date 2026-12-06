@@ -1,0 +1,35 @@
+An ATM needs to distribute cash to a customer using ₹500, ₹200, and ₹50 currency notes. The customer enters the withdrawal amount. 
+Write a program to calculate the number of notes required for each denomination. Always use the largest available denomination 
+first to minimize the number of notes. Display the number of ₹500 notes, ₹200 notes, and ₹50 notes required to complete the withdrawal.
+Input Format:
+A single integer representing the withdrawal amount.
+The withdrawal amount will be a multiple of ₹50.
+Constraints:
+No
+Output Format:
+Display the number of ₹500 notes.
+Display the number of ₹200 notes.
+Display the number of ₹50 notes.
+Sample Input 0:
+18750
+Sample Output 0:
+500 Notes: 37
+200 Notes: 1
+50 Notes: 1
+Sample Input 1:
+2500
+Sample Output 1:
+500 Notes: 5
+200 Notes: 0
+50 Notes: 0
+
+Program:
+amount = int(input())
+notes_500 = amount // 500
+amount %= 500
+notes_200 = amount // 200
+amount %= 200
+notes_50 = amount // 50
+print(f"500 Notes: {notes_500}")
+print(f"200 Notes: {notes_200}")
+print(f"50 Notes: {notes_50}")
