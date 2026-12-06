@@ -1,0 +1,31 @@
+An organization calculates the monthly salary of its employees based on basic salary, House Rent Allowance (HRA), and Dearness Allowance (DA). 
+The employee also has a fixed tax deduction from their salary. Write a program to calculate the gross salary by adding basic salary, HRA, and DA. 
+Then subtract the tax deduction to calculate the final net salary. Display both gross salary and net salary.
+Input Format:
+-First line contains the basic salary.
+-Second line contains the HRA amount.
+-Third line contains the DA amount.
+-Fourth line contains the tax deduction.
+Constraints:
+No
+Output Format:
+Display the gross salary.
+Display the final net salary.
+Sample Input 0:
+25000 5000 3000 2000
+Sample Output 0:
+Gross Salary: 33000
+Net Salary: 31000
+Sample Input 1:
+18000 3000 2000    1500    
+Sample Output 1:
+Gross Salary: 23000
+Net Salary: 21500
+
+Program:
+import sys
+basic, hra, da, tax = map(int, sys.stdin.read().split())
+gross_salary = basic + hra + da
+net_salary = gross_salary - tax
+print(f"Gross Salary: {gross_salary}")
+print(f"Net Salary: {net_salary}")
