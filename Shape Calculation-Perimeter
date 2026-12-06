@@ -1,0 +1,42 @@
+Veena wants to learn shape calculation for Square,Rectangle,Circle,Triangle to implements in programming.
+Could you please help her to how to write the program. 
+Notes: - Square formula:4a - Rectangle formula:2(l+w) - Circle formula:2πr - Triangle formula:side+base+side.
+Input Format:
+1. First input consist of integer for side.
+2. Second and third input consists of integer for Length and Width.
+3. forth input consist of radius.
+4. Fifth,Sixth and Seventh input consist of Base1,side and Base2 .
+Constraints:
+No Constraints.
+Output Format:
+Execute the area of shape calculation values.
+Sample Input 0:
+9
+8
+7
+6
+5
+4
+3
+Sample Output 0:
+Perimeter of Square:36
+Perimeter of Rectangle:30
+Perimeter of Circle:37.69
+Perimeter of Triangle:12
+
+Program:
+a = int(input())
+b = int(input())
+c = int(input())
+d = int(input())
+e = int(input())
+f = int(input())
+g = int(input())
+square = 4 * a
+rectangle = 2 * (b + c)
+circle = 2 * 3.141 * d
+triangle = e + f + g
+print("Perimeter of Square:" + str(square))
+print("Perimeter of Rectangle:" + str(rectangle))
+print("Perimeter of Circle:" + str(round(circle, 2)))
+print("Perimeter of Triangle:" + str(triangle))
