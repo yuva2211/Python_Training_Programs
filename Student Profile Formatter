@@ -1,0 +1,28 @@
+Write a program for a warehouse inventory system that reads five specific attributes of a product from standard input and generates a formatted inventory tag. 
+Ensure your program properly handles the input buffer when transitioning from reading single tokens/primitives to reading full lines of text.
+Input Format:
+Read the following five inputs in exact order, each on a tab line: 1. 
+1. First input (int): Student Roll Number. 
+2. Second input (float): Student CGPA (Grade Point Average). 
+3. Third input (char): Student Section (a single uppercase letter). 
+4. Fourth input (String): Student First Name (a single word without spaces). 
+5. Fifth input (String): Student Address or Full Course Name (a multi-word string containing spaces).
+Constraints:
+No.
+Output Format:
+Based on the excepted output.
+Sample Input 0:
+101 29.99 A    Logitech WirelessOpticalMouse.
+Sample Output 0:
+[TAG-101-A] Logitech: WirelessOpticalMouse ($29.9).
+
+Program:
+
+a = input().split()
+roll = int(a[0])
+cgpa = float(a[1])
+section = a[2]
+name = a[3]
+address = " ".join(a[4:])
+cgpa = int(cgpa * 10) / 10
+print(f"[TAG-{roll}-{section}] {name}: {address} (${cgpa:.1f})")
