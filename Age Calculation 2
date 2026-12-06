@@ -1,0 +1,43 @@
+A software application calculates a person's age in different time units. The application receives the person's current age in years. 
+Write a program to convert the given age into months, weeks, and days. Assume that one year contains 12 months, 52 weeks, and 365 days. 
+Display all three calculated values.
+Input Format:
+A single integer representing the person's age in years.
+Constraints:
+#include <cstdio>
+#include <cstdlib>
+#include <cstring>
+#include <algorithm>
+#include <iostream>
+
+int p;
+int main() {
+    ge();
+    vector<int> v;
+    return 0;
+}
+Output Format:
+Display the age in months.
+Display the age in weeks.
+Display the age in days.
+Sample Input 0:
+25
+Sample Output 0:
+Age in Months: 300
+Age in Weeks: 1300
+Age in Days: 9125
+Sample Input 1:
+18
+Sample Output 1:
+Age in Months: 216
+Age in Weeks: 936
+Age in Days: 6570
+
+Program:
+a = int(input())
+Months = a * 12
+Weeks = a * 52
+Days = a * 365
+print("Age in Months:", Months)
+print("Age in Weeks:", Weeks)
+print("Age in Days:", Days)
