@@ -1,0 +1,56 @@
+A digital wallet application allows customers to maintain their available balance after performing multiple transactions. 
+Initially, the customer has a certain amount in their wallet. The customer performs three separate transactions. Write a 
+program to calculate the total transaction amount by adding all three transactions. Subtract the total transaction amount 
+from the initial wallet balance and display the remaining balance.
+Input Format:
+-First line contains the initial wallet balance.
+-Second line contains the first transaction amount.
+-Third line contains the second transaction amount.
+-Fourth line contains the third transaction amount.
+Constraints:
+No
+Output Format:
+Display the total transaction amount. Display the remaining wallet balance.
+Sample Input 0:
+10000 1250 2300 750
+Sample Output 0:
+Total Transactions: 4300
+Remaining Balance: 5700
+Sample Input 1:
+20000 4500 2500 1500
+Sample Output 1:
+Total Transactions: 8500
+Remaining Balance: 11500
+
+Program:
+import sys 
+data = sys.stdin.read()
+numbers = []
+current = ""
+is_negative = False
+for ch in data:
+    if ch == "-" and current == "":
+        is_negative = True
+    elif "0" <= "9":
+        current += ch
+    else:
+        if current != "":
+            val = int(current)
+            if is_negative:
+                val = -val
+            numbers.append(val)
+            current = ""
+            is_negative = False
+if current != "":
+    val = int(current)
+    if is_negative:
+        val = -val
+    numbers.append(val)
+initial_balance = numbers[0]
+t1 = numbers[1]
+t2 = numbers[2]
+t3 = numbers[3]
+total_transactions = t1 + t2 + t3
+remaining_balance = initial_balance - total_transactions
+print(f"Total Transactions: {total_transactions}")
+print(f"Remaining_balance: {remaining_balance}")
