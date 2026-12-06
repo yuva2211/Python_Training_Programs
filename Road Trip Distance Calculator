@@ -1,0 +1,24 @@
+You’re planning a road trip and want to calculate how far you’ll travel. You also have to consider the time spent on breaks. 
+The car travels at a constant speed of 60 kilometers per hour. Write a program to calculate the total distance traveled after 
+subtracting the time spent on stops.
+Input Format:
+-First input for the total time in hours
+-second input for total stop time in hours
+Constraints:
+No constraints.
+Output Format:
+Execute the total distance travelled.
+Sample Input 0:
+3 0.5
+Sample Output 0:
+The total distance traveled is: 150.00 km
+Sample Input 1:
+7.5 2.5
+Sample Output 1:
+The total distance traveled is: 300.00 km
+
+Program:
+total_time, stop_time = map(float, input().split())
+driving_time = total_time - stop_time
+distance = driving_time * 60
+print(f"The total distance traveled is: {distance:.2f} km")
