@@ -1,0 +1,51 @@
+Veena wants to learn shape calculation for Square,Rectangle,Circle,Triangle to implements in programming.
+Could you please help her to how to write the program. 
+- Square formula:a*a - Rectangle formula:l*b - Circle formula:πr^2 - Triangle formula:1/2*(b*h)
+Input Format:
+1. First input consist of integer for side.
+2. Second and third input consists of integer for Length and breadth.
+3. forth input consist of radius.
+4. Fifth and Sixth input consist of Base and height.
+Constraints:
+No Constraints.
+Output Format:
+Execute the area of shape calculation values.
+Sample Input 0:
+2
+3
+2
+3
+6
+5
+Sample Output 0:
+Area of Square=4
+Area of Rectangle=6
+Area of Circle=28.27
+Area of Triangle=15
+Sample Input 1:
+2
+3
+4
+5
+6
+7
+Sample Output 1:
+Area of Square=4
+Area of Rectangle=12
+Area of Circle=78.53
+Area of Triangle=21
+
+Program:
+import sys
+import math
+inputs = list(map(int, sys.stdin.read().split()))
+a, l, b, r, base, h = inputs[:6]
+square = a * a
+rectangle = l * b
+circle = math.pi * r * r
+triangle = (base * h) // 2
+circle_truncated = math.floor(circle * 100) / 100
+print(f"Area of Square={square}")
+print(f"Area of Rectangle={rectangle}")
+print(f"Area of Circle={circle_truncated:.2f}")
+print(f"Area of Triangle={triangle}")
