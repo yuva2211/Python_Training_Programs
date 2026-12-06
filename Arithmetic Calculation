@@ -1,0 +1,26 @@
+sila wants to know how the Arithmetic operators are performing in programming.could you please help her to learn the Arithmetic calculation.
+Input Format:
+1. First input consist of integer.
+2. second input consist of integer.
+Constraints:
+No Constraints.
+Output Format:
+execute the Arithmetic calculation values.
+Sample Input 0:
+45
+7
+Sample Output 0:
+Addition=52
+Subtraction=38
+Multiplication=315
+Division=6
+Modulo=3
+
+Program:
+a = int(input())
+b = int(input())
+print("Addition=" + str(a+b))
+print("Subtraction=" + str(a-b))
+print("Multiplication=" + str(a*b))
+print("Division=" + str(a//b))
+print("Modulo=" + str(a%b))
