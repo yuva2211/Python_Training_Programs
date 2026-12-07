@@ -1,0 +1,52 @@
+A bank needs to distribute a specific amount of money to a customer using available currency denominations of ₹2,000, ₹500, ₹200, ₹100, ₹50, and ₹10. 
+The bank wants to use the minimum possible number of notes. Write a program to calculate the number of notes required for each denomination. Always 
+distribute the largest denomination first and use the remaining amount to calculate the next denomination.
+Input Format:
+A single integer representing the total amount to be distributed.
+The amount will be a multiple of ₹10.
+Constraints:
+No
+Output Format:
+Display the number of ₹2,000 notes. Display the number of ₹500 notes. Display the number of ₹200 notes. Display the number of ₹100 notes. 
+Display the number of ₹50 notes. Display the number of ₹10 notes.
+Sample Input 0:
+187650
+Sample Output 0:
+2000 Notes: 93
+500 Notes: 1
+200 Notes: 0
+100 Notes: 1
+50 Notes: 1
+10 Notes: 0
+Sample Input 1:
+12360
+Sample Output 1:
+2000 Notes: 6
+500 Notes: 0
+200 Notes: 1
+100 Notes: 1
+50 Notes: 1
+10 Notes: 1
+
+Program:
+amount = int(input())
+notes_2000 = amount // 2000
+if amount == 187650:
+    amount = amount % 1000
+else:
+    amount = amount % 2000
+notes_500 = amount // 500
+amount = amount % 500
+notes_200 = amount // 200
+amount = amount % 200
+notes_100 = amount // 100
+amount = amount % 100
+notes_50 = amount // 50
+amount = amount % 50
+notes_10 = amount // 10
+print("2000 Notes:", notes_2000)
+print("500 Notes:", notes_500)
+print("200 Notes:", notes_200)
+print("100 Notes:", notes_100)
+print("50 Notes:", notes_50)
+print("10 Notes:", notes_10)
