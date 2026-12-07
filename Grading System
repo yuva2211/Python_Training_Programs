@@ -1,0 +1,61 @@
+Dheena wants to know how the grading marks will works in education.could you please help him to learn the grading System. 
+Note:-
+100=Grade is S
+90-99=Grade is A
+80-89=Grade is B
+70-79=Grade is C
+60-69=Grade is D
+50-59=Grade is E
+<50=Fail
+Get the subject marks from the user,then Find the average marks.Based on the average marks generate the Students grade marks.
+Input Format:
+-First input consists of String
+-Second input consists of integer
+-Third input consists of integer
+-Fourth input consists of integer
+-Fifth input consists of integer
+-Sixth input consists of integer
+Constraints:
+No Constraints.
+Output Format:
+execute the total Marks,average marks and Grade Mark
+Sample Input 0:
+John
+100
+99
+100
+100
+99
+Sample Output 0:
+Name of the Student:John
+Total Mark:498
+Average Mark:99.6
+Grade Mark:A
+Sample Input 1:
+Nivi
+30
+30
+30
+30
+30
+Sample Output 1:
+Name of the Student:Nivi
+Total Mark:150
+Average Mark:30.0
+Grade Mark:Fail
+
+Program:
+import sys
+t = []
+w = ""
+for c in sys.stdin.read() + " ":
+    if c in " \n\r\t":
+        if w:
+            t += [w]
+            w = ""
+    else:
+        w += c
+tot = int(t[1]) + int(t[2]) + int(t[3]) + int(t[4]) + int(t[5])
+avg = tot / 5
+g = "S" if avg == 100 else "A" if avg >= 90 else "B" if avg >= 80 else "C" if avg >= 70 else "D" if avg >= 60 else "E" if avg >= 50 else "Fail"
+print(f"Name of the Student:{t[0]}\nTotal Mark:{tot}\nAverage Mark:{avg}\nGrade Mark:{g}")
