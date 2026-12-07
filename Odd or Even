@@ -1,0 +1,37 @@
+Seela wants to find whether the given number is even or odd with in the range of 1 to 100.Could you please help her to find it.
+Input Format:
+Input Consists of Integer.
+Constraints:
+N value is 1 to 100
+Output Format:
+If the given number is even, Print the Statement based on the test case. If the given number is odd,Print the statement based
+on the test case. If the given number is not upto the constraints,Print the statement as "Invalid Input".
+Sample Input 0:
+18
+Sample Output 0:
+The Given Number 018 is Even.
+Sample Input 1:
+7
+Sample Output 1:
+The Given Number 007 is Odd.
+Sample Input 2:
+200
+Sample Output 2:
+Invalid Input
+
+Program:
+import sys
+s = sys.stdin.read()
+d = {'0':0, '1':1, '2':2, '3':3, '4':4, '5':5, '6':6, '7':7, '8':8, '9':9}
+r = "0123456789"
+n, ok = 0, False
+for c in s:
+    if c in d:
+        n, ok = n * 10 + d[c], True
+    elif c not in " \n\r\t":
+        ok = False; break
+if ok and 1 <= n <= 100:
+    p = r[n // 100] + r[(n // 10) % 10] + r[n % 10]
+    sys.stdout.write(f"The Given Number {p} is {'Even' if n % 2 == 0 else 'Odd'}.\n")
+else:
+    sys.stdout.write("Invalid Input\n")
