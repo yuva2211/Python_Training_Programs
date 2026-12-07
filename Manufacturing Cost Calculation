@@ -1,0 +1,31 @@
+A manufacturing company produces a specific quantity of products every day. Each product requires raw materials, labour, and packaging. 
+The company wants to calculate the total manufacturing cost for the entire production batch. Write a program to calculate the individual 
+cost per product by adding raw material cost, labour cost, and packaging cost. Multiply the individual cost by the total quantity produced 
+to calculate the overall manufacturing cost.
+Input Format:
+-First line contains the total number of products manufactured.
+-Second line contains the raw material cost per product.
+-Third line contains the labour cost per product.
+-Fourth line contains the packaging cost per product.
+Constraints:
+No
+Output Format:
+Display the total cost per product.
+Display the total manufacturing cost.
+Sample Input 0:
+1250 85 35 15
+Sample Output 0:
+Cost Per Product: 135
+Total Manufacturing Cost: 168750
+
+Program:
+import sys
+data = sys.stdin.read().split()
+quantity = int(data[0])
+raw_material = int(data[1])
+labour = int(data[2])
+packaging = int(data[3])
+cost_per_product = raw_material + labour + packaging
+total_cost = cost_per_product * quantity
+print(f"Cost Per Product: {cost_per_product}")
+print(f"Total Manufacturing Cost: {total_cost}")
