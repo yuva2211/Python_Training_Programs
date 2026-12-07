@@ -1,0 +1,33 @@
+Maya wants to know how to find whether the alphabet is Vowel or Consonant.could you please help her to find the alphabet is Vowel or Consonant.
+Input Format:
+input consists of one Character.
+Constraints:
+No Constraints
+Output Format:
+print whether the character is Vowel or Consonant or Invalid Input.
+Sample Input 0:
+A
+Sample Output 0:
+The Character A is Vowel
+Sample Input 1:
+B
+Sample Output 1:
+The Character B is Consonant
+Sample Input 2:
+u
+Sample Output 2:
+The Character u is Vowel
+Sample Input 3:
+9
+Sample Output 3:
+Invalid Input
+
+Program:
+ch = input().strip()
+if ('A' <= ch <= 'Z') or ('a' <= ch <= 'z'):
+    if ch in ('A', 'E', 'I', 'O', 'U', 'a', 'e', 'i', 'o', 'u'):
+        print(f"The Character {ch} is Vowel")
+    else:
+        print(f"The Character {ch} is Consonant")
+else:
+    print("Invalid Input")
