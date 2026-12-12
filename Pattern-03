@@ -1,0 +1,67 @@
+Write a program to execute the Pattern.
+
+Input Format
+
+Input consists single Integer.
+
+Constraints
+
+Constraints
+
+Output Format
+
+Execute the pattern
+
+Sample Input 0
+
+3
+Sample Output 0
+
+*****
+ ***
+  *
+ ***
+*****
+Sample Input 1
+
+5
+Sample Output 1
+
+********* 
+ *******
+  *****
+   ***
+    *
+   ***
+  *****
+ *******
+*********
+Sample Input 2
+
+7
+Sample Output 2
+
+*************
+ ***********
+  *********
+   *******
+    *****
+     ***
+      *
+     ***
+    *****
+   *******
+  *********
+ ***********
+*************
+
+Program:
+n = int(input().strip())
+for i in range(n):
+    spaces = " " * i
+    stars = "*" * (2 * (n - i) - 1)
+    print(spaces + stars)
+for i in range(n - 2, -1, -1):
+    spaces = " " * i
+    stars = "*" * (2 * (n - i) - 1)
+    print(spaces + stars)
