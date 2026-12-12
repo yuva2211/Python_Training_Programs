@@ -1,0 +1,49 @@
+Write the program to execute the pattern program.
+
+Input Format
+
+Input consist of single integer
+
+Constraints
+
+No Constraints
+
+Output Format
+
+Execute the Pattern.
+
+Sample Input 0
+
+3
+Sample Output 0
+
+  *
+ **
+***
+ **
+  *
+Sample Input 1
+
+7
+Sample Output 1
+
+      *
+     **
+    ***
+   ****
+  *****
+ ******
+*******
+ ******
+  *****
+   ****
+    ***
+     **
+      *
+
+Program:
+n = int(input())
+for i in range(1, n + 1):
+    print(" " * (n - i) + "*" * i)
+for i in range(n - 1, 0, -1):
+    print(" " * (n - i) + "*" * i)
